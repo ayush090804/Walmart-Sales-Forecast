@@ -34,5 +34,6 @@ To open the stremalit app open the terminal and run:
     $ streamlit run app.py
 
 
-### Authors
-[Jose Miguel Correa](https://github.com/sandoval19) and [Ana Maria Pinto](https://github.com/apinto25/)
+## Authors
+
+Based on an open-source project, extended and modified by Ayush Yadav
